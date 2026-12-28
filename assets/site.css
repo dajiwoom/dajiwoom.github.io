@@ -190,6 +190,7 @@ button.btn { font-family: inherit; }
 }
 .trust-ic .ic { width: 20px; height: 20px; }
 .trust-item strong { display: block; font-size: 13.5px; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; line-height: 1.4; }
+.trust-item strong .biz-label, .trust-item strong .biz-no { white-space: nowrap; }
 .trust-item .t-small { display: block; font-size: 12px; color: var(--muted); margin-top: 1px; line-height: 1.4; }
 @media (max-width: 920px) { .trust { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 480px) {
@@ -198,7 +199,13 @@ button.btn { font-family: inherit; }
   .trust-ic { width: 30px; height: 30px; border-radius: 9px; }
   .trust-ic .ic { width: 17px; height: 17px; }
   .trust-item strong { font-size: 12.5px; line-height: 1.4; }
+  .trust-item strong .biz-no { display: block; }
   .trust-item .t-small { font-size: 11px; }
+}
+@media (max-width: 360px) {
+  .trust-item { padding: 11px 9px; gap: 7px; }
+  .trust-item strong { font-size: 11.5px; }
+  .trust-item .t-small { font-size: 10.5px; }
 }
 
 /* ---------- Sections ---------- */
