@@ -180,8 +180,8 @@ img { max-width: 100%; }
   margin: 0 12px; opacity: 0.8; flex: none;
 }
 @media (min-width: 769px) {
-  .hero h1 { max-width: max(calc(100% - 280px), 500px); }
-  .hero p { max-width: max(calc(100% - 240px), 460px); }
+  .hero h1 { max-width: max(calc(100% - 200px), 500px); }
+  .hero p { max-width: max(calc(100% - 300px), 460px); }
 }
 @media (min-width: 769px) and (max-width: 1024px) {
   .hero > .hero-wave { opacity: 0.6; }
@@ -189,7 +189,7 @@ img { max-width: 100%; }
 @media (max-width: 768px) {
   .hero > .hero-wave {
     right: -16px; top: 0; width: 180px; max-width: 48%; height: 100%;
-    object-fit: cover; object-position: right top; opacity: 0.38;
+    object-fit: cover; object-position: right top; opacity: 0.3;
   }
 }
 @media (max-width: 640px) {
