@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="다지움클린">
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1c9150"/>
-      <stop offset="1" stop-color="#0e522b"/>
+      <stop offset="0" stop-color="#062a52"/>
+      <stop offset="0.55" stop-color="#0b5c91"/>
+      <stop offset="0.85" stop-color="#1aa2c7"/>
+      <stop offset="1" stop-color="#4cc4e2"/>
     </linearGradient>
   </defs>
   <rect width="64" height="64" rx="14.5" fill="url(#g)"/>
-  <path d="M34.5 22.5 H20.5 A2.5 2.5 0 0 0 18 25 V40 A2.5 2.5 0 0 0 20.5 42.5 H34.5" fill="none" stroke="#ffffff" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M43.5 14.5 V49.5" fill="none" stroke="#ffffff" stroke-width="5.8" stroke-linecap="round"/>
-  <path d="M43.5 34 H50.5" fill="none" stroke="#e6c15c" stroke-width="5.2" stroke-linecap="round"/>
+  <path d="M32 10C29.5 15.5 24.5 21.5 20.6 27.6 17.2 32.9 15 37.3 15 41.8a17 17 0 0 0 34 0c0-4.5-2.2-8.9-5.6-14.2C39.5 21.5 34.5 15.5 32 10z" fill="#ffffff"/>
+  <path d="M20.8 42.6c3.3-4.2 6-4.2 9.6 0s6.1 4.1 9.4 0c1.5-1.9 2.6-2.3 3.9-1" fill="none" stroke="#1aa2c7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
